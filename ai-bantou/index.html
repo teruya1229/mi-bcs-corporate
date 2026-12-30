@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>AI番頭｜サポート｜合同会社MI.BCS</title>
+<meta name="description" content="AI番頭は、現場で受け取った写真から受付内容を整理し、見積書の作成やGoogleカレンダーへの予約登録を支援する事業者向けアプリです。">
+<link rel="canonical" href="https://mi-bcs.co.jp/ai-bantou/">
+<style>:root{--ink:#10293b;--accent:#056d6b;--line:#d6e3e6;--sub:#475f6d;--pale:#edf7f5;--navy:#0b2032}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.9 system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere;line-break:strict}
+a{color:var(--accent);text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid #dc8c13;outline-offset:4px}
+.wrap{width:min(1100px,90%);margin:auto}
+.skip{position:absolute;left:-200vw;top:0}
+.skip:focus{left:10px;background:white;color:var(--ink);padding:12px;z-index:3}
+.top,.brand,nav,.row,.foot{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{gap:10px;font-size:23px;font-weight:800;letter-spacing:-.04em;text-decoration:none;color:var(--ink)}
+.brand svg{width:34px;height:34px}
+nav a{text-decoration:none;padding:22px 0 19px;border-bottom:3px solid transparent;font-size:14px;color:var(--sub);font-weight:650}
+nav a[aria-current],nav a:hover{color:var(--accent);border-color:var(--accent)}
+.hero{background:radial-gradient(ellipse at 100% 20%,#123e48 0,transparent 70%),var(--navy);color:#fff}
+.intro{padding:48px 0 50px;max-width:790px}
+.eyebrow,.num{font-weight:750;color:var(--accent);font-size:12px;letter-spacing:.12em}
+.hero .eyebrow{color:#89e3cd}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,4.4vw,47px);line-height:1.4;margin:10px 0 14px;letter-spacing:-.036em}
+.hero p{color:#dce9ed;font-size:16px;max-width:44em}
+.hero .updated{font-size:13px;color:#b4d0d8;margin-top:16px}
+.hero .quick{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.quick a,.button{display:inline-flex;gap:14px;align-items:center;padding:10px 18px;min-height:46px;font-size:14px;font-weight:700;text-decoration:none;background:#87e1c8;color:#092c32;border-radius:8px}
+.quick a+ a{background:transparent;border:1px solid #668993;color:white}
+.quick a:hover,.button:hover{box-shadow:0 0 0 2px #40ac99}
+.art{flex:0 0 29%;max-width:300px}
+.grid{display:grid;grid-template-columns:250px minmax(0,1fr);gap:clamp(32px,6vw,86px);padding:48px 0 80px}
+aside{align-self:start;position:sticky;top:20px}
+aside h2{font-size:14px;letter-spacing:.1em;margin-bottom:12px}
+aside a{display:flex;gap:12px;padding:10px 2px;border-top:1px solid var(--line);font-size:14px;align-items:baseline;color:var(--ink);text-decoration:none}
+aside a:hover{color:var(--accent);background:var(--pale)}
+article{max-width:760px}
+section{scroll-margin-top:24px}
+section+section{border-top:1px solid var(--line);margin-top:32px;padding-top:32px}
+h2{font-size:clamp(20px,2.3vw,25px);line-height:1.5;letter-spacing:-.018em}
+h2 .num{display:block;margin-bottom:5px}
+h3{font-size:17px;line-height:1.55;margin-top:22px}
+section p,ul,ol{margin:12px 0 0;color:#294458}
+ul,ol{padding-left:1.5em}
+li+li{margin-top:7px}
+li::marker{color:var(--accent);font-weight:750}
+strong{color:var(--ink)}
+.tip{background:var(--pale);border-left:4px solid var(--accent);padding:14px 18px;margin-top:20px;font-size:15px}
+details{border-bottom:1px solid var(--line)}
+details:last-child{border:0}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 0;line-height:1.6}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'＋';color:var(--accent);font-size:18px}
+details[open] summary::after{content:'−'}
+details p{margin:0 0 20px}
+.button{background:var(--accent);color:white;margin-top:15px;font-size:16px}
+address{margin-top:14px;font-style:normal;color:var(--sub);font-size:14px}
+footer{background:var(--navy);color:#d7e6ec;font-size:13px}
+.foot{padding:30px 0;flex-wrap:wrap;gap:16px}
+.foot a{color:#e8f8f6}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px}
+@media(max-width:800px){
+ .grid{grid-template-columns:minmax(0,1fr);gap:32px;padding:30px 0 48px}
+ aside{position:static}
+ .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+ .art{display:none}
+ .top{flex-direction:column;align-items:flex-start;gap:0;padding-top:13px}
+ .brand{font-size:21px}
+ nav{width:100%;justify-content:flex-start;gap:24px}
+ nav a{padding:10px 0 9px;font-size:13px}
+ .intro{padding:32px 0}
+ .hero p{font-size:15px}
+}
+@media(max-width:480px){
+ body{font-size:15px}
+ nav{gap:0;justify-content:space-between}
+ nav a{font-size:clamp(11px,3.35vw,14px)}
+ h1{font-size:clamp(23px,6.55vw,30px)}
+ .toc{grid-template-columns:1fr}
+ aside a{padding:8px 2px}
+ .quick a{justify-content:center;width:100%}
+ .button{font-size:14px}
+ .links{gap:10px 16px}
+}
+@media print{.top nav,aside,.quick,.art,footer,.skip{display:none}.grid{display:block;padding:15px 0}.hero,.hero p,.hero .eyebrow,.hero .updated{background:white;color:#10293b}.intro{padding:12px 0}details:not([open])>:not(summary){display:block}h2,h3{break-after:avoid}section+section{margin-top:12px;padding-top:12px}}
+</style></head>
+<body id="top"><a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap top"><a class="brand" href="./"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#0b2939"/><path d="M10 10H26M10 17H18M10 24H14" fill="none" stroke="white" stroke-width="2.8" stroke-linecap="round"/><path d="m19 23 3 3 6-8" fill="none" stroke="#81e3ce" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>AI番頭</a><nav aria-label="メインメニュー"><a href="./" aria-current="page">サポート</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a></nav></div></header>
+<main id="main"><div class="hero"><div class="wrap row"><div class="intro"><div class="eyebrow">AI番頭　／　ご利用ガイド</div><h1>AI番頭 サポート</h1><p>AI番頭は、現場で受け取った写真から受付内容を整理し、見積書の作成やGoogleカレンダーへの予約登録を支援する事業者向けアプリです。</p><div class="quick"><a href="#help">よくある質問 <span aria-hidden="true">↓</span></a><a href="#contact">お問い合わせ <span aria-hidden="true">↓</span></a></div></div><svg class="art" viewBox="0 0 300 226" fill="none" aria-hidden="true">
+<circle cx="152" cy="113" r="101" stroke="#42737a" stroke-dasharray="3 6"/>
+<g transform="rotate(-11 114 107)"><rect x="47" y="30" width="132" height="167" rx="12" fill="#155562" stroke="#6daaa7"/><path d="M68 60h72M68 83h43M68 106h67M68 129h41M68 152h56" stroke="#71bdbb" stroke-width="5" stroke-linecap="round"/></g>
+<rect x="100" y="43" width="154" height="144" rx="15" fill="#edf8f8"/><path d="M100 84V58Q100 43 115 43H239Q254 43 254 58V84Z" fill="#7ce0c3"/><path d="M136 33v22m82-22v22" stroke="#0b2939" stroke-width="8" stroke-linecap="round"/>
+<path d="M124 108h14m23 0h14m23 0h14m-88 23h14m23 0h14m-51 23h14m23 0h14" stroke="#628390" stroke-width="8" stroke-linecap="round"/>
+<circle cx="231" cy="161" r="37" fill="#0b2939" stroke="#8befd0" stroke-width="3"/><path d="m215 161 11 11 21-24" stroke="#8befd0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<div class="wrap grid"><aside aria-label="目次"><h2>このページの内容</h2><div class="toc"><a href="#start"><span class="num" aria-hidden="true">01</span>利用を始める</a><a href="#photo"><span class="num" aria-hidden="true">02</span>写真の読み取り</a><a href="#google"><span class="num" aria-hidden="true">03</span>Google連携と予約</a><a href="#help"><span class="num" aria-hidden="true">04</span>よくある質問</a><a href="#account"><span class="num" aria-hidden="true">05</span>削除申請と解約</a><a href="#contact"><span class="num" aria-hidden="true">06</span>お問い合わせ</a></div></aside><article><section id="start"><h2><span class="num" aria-hidden="true">01</span>利用を始める前に</h2>
+<p>このページは合同会社MI.BCSが提供するAI番頭の販売版専用です。現在は一般販売の準備中で、当社が利用を案内した事業者が対象です。試用版をご利用の方は<a href="/ai-bantou-trial/">AI番頭 Trialの案内</a>をご覧ください。</p>
+<p>登録前に<a href="terms.html">利用規約</a>と<a href="privacy.html">プライバシーポリシー</a>をご確認ください。アカウントの登録だけでは利用を開始できません。</p>
+<ol><li>案内を受けたメールアドレスで登録し、届いたメールでアドレスを確認してからログインします。</li><li>「アカウント・契約状況」で契約を確認します。初めて登録する管理者は屋号・会社名を入力し、事業者設定で作業内容や営業時間などを保存します。</li><li>予約登録や写真保存を使う場合は、管理者が業務用のGoogleアカウントを連携します。</li></ol>
+<p><a href="https://teruya1229.github.io/ai-bantou-app/product/">ご案内済みの方はこちらからAI番頭を開く ↗</a></p></section>
+<section id="photo"><h2><span class="num" aria-hidden="true">02</span>写真の読み取りと保存の違い</h2>
+<p><strong>写真を読み取るとき</strong>は、受付票・発注書や機器の銘板を選び、送信内容を確認します。AI解析を使う場合は、同意して解析を実行すると選択した写真がOpenAIに送信されます。不要な個人情報は事前に隠してください。</p>
+<p><strong>写真を保管するとき</strong>は、Google Driveへの保存を別に操作します。読み取りを実行するだけではDriveに保存されません。保存後は連携先のアカウントでファイルを確認してください。</p>
+<p>利用できる機能は契約や設定によって異なります。写真のAI解析と型番の公式資料調査は提供準備中です。</p></section>
+<section id="google"><h2><span class="num" aria-hidden="true">03</span>Googleカレンダーへの登録</h2>
+<p>「Googleカレンダー連携」で「Googleで連携する」を選択し、権限を確認します。書き込みできるカレンダーの一覧から登録先を選び、「このカレンダーを使用する」を押します。</p>
+<p>AI番頭は登録先の重複を確認し、利用者が確定した予約を登録します。予定には氏名・住所・電話番号・金額などが含まれる場合があります。登録前に共有相手、日時（日本時間）、作業内容、金額を確認してください。</p>
+<p class="tip"><strong>登録結果が分からないとき</strong><br>同じ予約をすぐに登録し直すと、予定が重複するおそれがあります。先に登録先のカレンダーを開き、対象の日付と氏名を確認してください。</p></section>
+<section id="help"><h2><span class="num" aria-hidden="true">04</span>よくある質問</h2><details><summary>確認メールが届きません。</summary><p>入力したアドレス、迷惑メールフォルダ、受信制限を確認してください。解決しない場合は確認用リンクを転送せず、下の窓口にご連絡ください。</p></details><details><summary>ログイン後、契約確認から先に進めません。</summary><p>契約の案内を受けたアドレスでログインしているか確認し、「契約状況を再確認」を押してください。利用開始前や期限切れの場合は契約担当者にご確認ください。</p></details><details><summary>Google連携が切れたときはどうしますか。</summary><p>会社の管理者が「Googleカレンダー連携」で「状態を再確認」を押し、必要に応じて「Googleを再接続する」を選びます。使用するアカウントとカレンダーを確認し直してください。</p></details><details><summary>写真の保存に失敗しました。</summary><p>連携先のDriveに同じ写真がないか確認してください。空き容量、通信状態、利用上限とGoogleの接続状態を確認し、解決しない場合は、発生時刻とエラー表示をお知らせください。</p></details><details><summary>Googleとの連携だけを解除できますか。</summary><p>会社の管理者は「Googleカレンダー連携」の「この会社の連携を解除」から解除できます。会社のほかの利用者にも影響します。Google側のアクセス権も取り消す場合は、<a href="https://myaccount.google.com/connections">Googleアカウントの接続管理</a>から対象アプリを選択してください。</p></details></section>
+<section id="account"><h2><span class="num" aria-hidden="true">05</span>アカウントを削除したいとき</h2>
+<p>ログイン後、<a href="https://teruya1229.github.io/ai-bantou-app/product/onboarding.html">「アカウント・契約状況」</a>の「アカウント削除」で確認欄にチェックを入れ、「アカウント削除を申請する」を押します。「申請状況を再確認」で受付状況を確認できます。</p>
+<p>申請後、本人確認や会社の共有データの管理権限などを確認して処理します。受付時点で削除が完了するわけではありません。ログインできない場合は、下の窓口で削除申請を受け付けます。</p>
+<p>契約の解約は別の手続きです。契約時の案内をご確認ください。Googleカレンダーの登録済み予定やDrive上のファイル、端末に保存した見積書は自動で消えません。</p></section>
+<section id="contact"><h2><span class="num" aria-hidden="true">06</span>お問い合わせ</h2>
+<p>操作や契約についてのご相談、削除のご依頼は、合同会社MI.BCSまでメールでお知らせください。</p>
+<a class="button" href="mailto:bc.teruya@gmail.com?subject=%E3%80%90AI%E7%95%AA%E9%A0%AD%E3%80%91%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%B8%E3%81%AE%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">bc.teruya@gmail.com <span aria-hidden="true">↗</span></a>
+<p>不具合の場合は、発生日時、端末とブラウザ、操作した画面、エラーの文言をお知らせください。</p>
+<p class="tip">パスワード、認証コード、確認用リンク、お客様の氏名・住所・電話番号、受付票や写真の原本は送らないでください。</p>
+<address>合同会社ＭＩ．ＢＣＳ（合同会社MI.BCS）<br>代表者　照屋 昴<br>〒901-1204 沖縄県南城市大里字稲嶺2127-34</address></section>
+</article></div></main>
+<footer><div class="wrap foot"><div><a href="/">合同会社MI.BCS</a>　© 2026 MI.BCS</div><div class="links"><a href="./">サポート</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="#top">ページ上部へ ↑</a></div></div></footer>
+</body></html>
